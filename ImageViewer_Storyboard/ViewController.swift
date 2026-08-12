@@ -25,6 +25,7 @@ class ViewController: UITableViewController {
             if item.hasPrefix("IMG_8"){
                 pictures.append(item)
             }
+            
         }
         print(pictures)
         // Do any additional setup after loading the view.
