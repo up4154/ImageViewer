@@ -7,16 +7,16 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		408C827B302B003A00435DA5 /* ImageViewer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ImageViewer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		408C827B302B003A00435DA5 /* ImageViewer_Storyboard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ImageViewer_Storyboard.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		408C828D302B003A00435DA5 /* Exceptions for "ImageViewer_Storyboard" folder in "ImageViewer" target */ = {
+		408C828D302B003A00435DA5 /* Exceptions for "ImageViewer_Storyboard" folder in "ImageViewer_Storyboard" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 408C827A302B003A00435DA5 /* ImageViewer */;
+			target = 408C827A302B003A00435DA5 /* ImageViewer_Storyboard */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -24,7 +24,7 @@
 		408C827D302B003A00435DA5 /* ImageViewer_Storyboard */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				408C828D302B003A00435DA5 /* Exceptions for "ImageViewer_Storyboard" folder in "ImageViewer" target */,
+				408C828D302B003A00435DA5 /* Exceptions for "ImageViewer_Storyboard" folder in "ImageViewer_Storyboard" target */,
 			);
 			path = ImageViewer_Storyboard;
 			sourceTree = "<group>";
@@ -53,7 +53,7 @@
 		408C827C302B003A00435DA5 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				408C827B302B003A00435DA5 /* ImageViewer.app */,
+				408C827B302B003A00435DA5 /* ImageViewer_Storyboard.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -61,9 +61,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		408C827A302B003A00435DA5 /* ImageViewer */ = {
+		408C827A302B003A00435DA5 /* ImageViewer_Storyboard */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 408C828E302B003A00435DA5 /* Build configuration list for PBXNativeTarget "ImageViewer" */;
+			buildConfigurationList = 408C828E302B003A00435DA5 /* Build configuration list for PBXNativeTarget "ImageViewer_Storyboard" */;
 			buildPhases = (
 				408C8277302B003A00435DA5 /* Sources */,
 				408C8278302B003A00435DA5 /* Frameworks */,
@@ -76,11 +76,11 @@
 			fileSystemSynchronizedGroups = (
 				408C827D302B003A00435DA5 /* ImageViewer_Storyboard */,
 			);
-			name = ImageViewer;
+			name = ImageViewer_Storyboard;
 			packageProductDependencies = (
 			);
 			productName = ImageViewer_Storyboard;
-			productReference = 408C827B302B003A00435DA5 /* ImageViewer.app */;
+			productReference = 408C827B302B003A00435DA5 /* ImageViewer_Storyboard.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -98,7 +98,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 408C8276302B003A00435DA5 /* Build configuration list for PBXProject "ImageViewer" */;
+			buildConfigurationList = 408C8276302B003A00435DA5 /* Build configuration list for PBXProject "ImageViewer_Storyboard" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -112,7 +112,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				408C827A302B003A00435DA5 /* ImageViewer */,
+				408C827A302B003A00435DA5 /* ImageViewer_Storyboard */,
 			);
 		};
 /* End PBXProject section */
@@ -320,7 +320,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		408C8276302B003A00435DA5 /* Build configuration list for PBXProject "ImageViewer" */ = {
+		408C8276302B003A00435DA5 /* Build configuration list for PBXProject "ImageViewer_Storyboard" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				408C8291302B003A00435DA5 /* Debug */,
@@ -329,7 +329,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		408C828E302B003A00435DA5 /* Build configuration list for PBXNativeTarget "ImageViewer" */ = {
+		408C828E302B003A00435DA5 /* Build configuration list for PBXNativeTarget "ImageViewer_Storyboard" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				408C828F302B003A00435DA5 /* Debug */,
