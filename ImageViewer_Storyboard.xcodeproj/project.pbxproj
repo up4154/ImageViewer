@@ -7,16 +7,16 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		408C827B302B003A00435DA5 /* ImageViewer_Storyboard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ImageViewer_Storyboard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		408C827B302B003A00435DA5 /* ImageViewer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ImageViewer.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		408C828D302B003A00435DA5 /* Exceptions for "ImageViewer_Storyboard" folder in "ImageViewer_Storyboard" target */ = {
+		408C828D302B003A00435DA5 /* Exceptions for "ImageViewer_Storyboard" folder in "ImageViewer" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 408C827A302B003A00435DA5 /* ImageViewer_Storyboard */;
+			target = 408C827A302B003A00435DA5 /* ImageViewer */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -24,7 +24,7 @@
 		408C827D302B003A00435DA5 /* ImageViewer_Storyboard */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				408C828D302B003A00435DA5 /* Exceptions for "ImageViewer_Storyboard" folder in "ImageViewer_Storyboard" target */,
+				408C828D302B003A00435DA5 /* Exceptions for "ImageViewer_Storyboard" folder in "ImageViewer" target */,
 			);
 			path = ImageViewer_Storyboard;
 			sourceTree = "<group>";
@@ -53,7 +53,7 @@
 		408C827C302B003A00435DA5 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				408C827B302B003A00435DA5 /* ImageViewer_Storyboard.app */,
+				408C827B302B003A00435DA5 /* ImageViewer.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -61,9 +61,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		408C827A302B003A00435DA5 /* ImageViewer_Storyboard */ = {
+		408C827A302B003A00435DA5 /* ImageViewer */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 408C828E302B003A00435DA5 /* Build configuration list for PBXNativeTarget "ImageViewer_Storyboard" */;
+			buildConfigurationList = 408C828E302B003A00435DA5 /* Build configuration list for PBXNativeTarget "ImageViewer" */;
 			buildPhases = (
 				408C8277302B003A00435DA5 /* Sources */,
 				408C8278302B003A00435DA5 /* Frameworks */,
@@ -76,11 +76,11 @@
 			fileSystemSynchronizedGroups = (
 				408C827D302B003A00435DA5 /* ImageViewer_Storyboard */,
 			);
-			name = ImageViewer_Storyboard;
+			name = ImageViewer;
 			packageProductDependencies = (
 			);
 			productName = ImageViewer_Storyboard;
-			productReference = 408C827B302B003A00435DA5 /* ImageViewer_Storyboard.app */;
+			productReference = 408C827B302B003A00435DA5 /* ImageViewer.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -98,7 +98,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 408C8276302B003A00435DA5 /* Build configuration list for PBXProject "ImageViewer_Storyboard" */;
+			buildConfigurationList = 408C8276302B003A00435DA5 /* Build configuration list for PBXProject "ImageViewer" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -112,7 +112,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				408C827A302B003A00435DA5 /* ImageViewer_Storyboard */,
+				408C827A302B003A00435DA5 /* ImageViewer */,
 			);
 		};
 /* End PBXProject section */
@@ -150,8 +150,7 @@
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -181,8 +180,7 @@
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -322,7 +320,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		408C8276302B003A00435DA5 /* Build configuration list for PBXProject "ImageViewer_Storyboard" */ = {
+		408C8276302B003A00435DA5 /* Build configuration list for PBXProject "ImageViewer" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				408C8291302B003A00435DA5 /* Debug */,
@@ -331,7 +329,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		408C828E302B003A00435DA5 /* Build configuration list for PBXNativeTarget "ImageViewer_Storyboard" */ = {
+		408C828E302B003A00435DA5 /* Build configuration list for PBXNativeTarget "ImageViewer" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				408C828F302B003A00435DA5 /* Debug */,
